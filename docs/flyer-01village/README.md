@@ -4,7 +4,9 @@
 
 - `CLS別府_A4チラシ.pdf` … 印刷用（A4 縦、塗り足しなし、フォント埋め込み・ロゴはベクター）
 - `CLS別府_A4チラシ.png` … 共有・プレビュー用（350dpi）
-- `flyer.html` … 元データ。`render.js` で PDF / PNG を書き出す
+- `CLS別府_A4チラシ_横.pdf` / `CLS別府_A4チラシ_横.png` … A4 横長版（左に写真と日程、右に QR）
+- `flyer.html` … 縦版の元データ。`render.js` で PDF / PNG を書き出す
+- `flyer_landscape.html` … 横長版の元データ。`render_landscape.js` で書き出す
 
 掲載内容：第2回 2027/1/23（土）13:00〜、会場 別府市レンガホール（旧別府郵便電話局電話分室）、
 公式サイト QR（https://www.cls-beppu.com/）、LINE オープンチャット QR。
